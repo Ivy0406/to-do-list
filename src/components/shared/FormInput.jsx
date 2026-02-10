@@ -10,7 +10,7 @@ const FormInput = ({ label, id, type, value, placeholder, onChange, error, autoC
             <span className="hidden lg:inline">{label}</span>
           </>
         ) : (
-          {label}
+          label
         )}
       </label>
       <input
